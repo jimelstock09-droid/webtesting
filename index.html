@@ -1,0 +1,304 @@
+
+<!DOCTYPE html >
+<html lang="id">
+<head>
+ <meta charset="UTF-8">
+ <meta name="viewport" content="width=device-width, initial-scale=1.0">
+ <title>Nama Website Top-Up Game Anda - Premium Gaming Experience</title>
+ <!-- Link ke Font Awesome (untuk ikon) -->
+ <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+ <!-- Link ke Google Fonts (contoh: Poppins untuk kesan modern) -->
+ <link rel="preconnect" href="https://fonts.googleapis.com">
+ <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+ <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+ <!-- Link ke CSS -->
+ <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+ <!-- Header Section -->
+ <header>
+ <div class="container">
+ <div class="logo">
+ <a href="index.html"><img src="logo-premium.png" alt="Logo Website Premium"></a>
+ </div>
+ <nav>
+ <ul>
+ <li><a href="index.html">Beranda</a></li>
+ <li><a href="daftar-game.html">Game Store</a></li>
+ <li><a href="cara-topup.html">Panduan</a></li>
+ <li><a href="promo.html">Promosi Eksklusif</a></li>
+ <li><a href="support.html">Dukungan 24/7</a></li>
+ </ul>
+ </nav>
+ <div class="header-actions">
+ <a href="#game-selection" class="btn btn-secondary btn-hover-effect">Pilih Game</a>
+ <!-- Jika ada fitur login/akun -->
+ <a href="akun.html" class="btn btn-account"><i class="fas fa-user"></i> Akun Saya</a>
+ </div>
+ <!-- Tombol Hamburger untuk Mobile -->
+ <button class="hamburger-menu">
+ <i class="fas fa-bars"></i>
+ </button>
+ </div>
+ </header>
+
+ <!-- Hero Section -->
+ <section class="hero">
+ <div class="hero-overlay"></div>
+ <div class="container">
+ <div class="hero-content">
+ <h1 class="hero-title">UNLEASH YOUR VICTORY</h1>
+ <p class="hero-subtitle">Level Up Your Game. Top-Up Cepat, Aman, dan Penuh Keuntungan.</p>
+ <a href="#game-selection" class="btn btn-hero btn-hover-effect">Mulai Top-Up Sekarang!</a>
+ </div>
+ <div class="hero-scroll-indicator">
+ <i class="fas fa-chevron-down"></i>
+ <span>Scroll Down</span>
+ </div>
+ </div>
+ </section>
+
+ <!-- Game Selection Section -->
+ <section id="game-selection" class="game-selection">
+ <div class="container">
+ <h2 class="section-title">Temukan Game Favoritmu</h2>
+ <div class="search-filter">
+ <input type="text" id="game-search" placeholder="Cari game berdasarkan nama...">
+ <select id="game-genre">
+ <option value="">Semua Genre</option>
+ <option value="moba">MOBA</option>
+ <option value="fps">FPS/Shooter</option>
+ <option value="rpg">RPG</option>
+ <option value="mmorpg">MMORPG</option>
+ <option value="battle-royale">Battle Royale</option>
+ <option value="card">Card Game</option>
+ <option value="casual">Casual</option>
+ <!-- Tambahkan genre lain sesuai kebutuhan -->
+ </select>
+ </div>
+ <div class="game-list-premium">
+ <!-- Contoh Item Game 1 -->
+ <div class="game-card premium" data-genre="moba" data-id="ml">
+ <div class="card-header">
+ <img src="game-ml-logo.png" alt="Mobile Legends Logo" class="game-logo">
+ <h3 class="game-title">Mobile Legends: Bang Bang</h3>
+ <span class="game-genre">MOBA</span>
+ </div>
+ <div class="card-body">
+ <p class="game-description">Dapatkan Diamond MLBB dengan proses instan dan bonus melimpah.</p>
+ </div>
+ <div class="card-footer">
+ <a href="topup.html?game=mlbb" class="btn btn-game btn-hover-effect">Top-Up Diamond</a>
+ </div>
+ </div>
+
+ <!-- Contoh Item Game 2 -->
+ <div class="game-card premium" data-genre="battle-royale" data-id="pubg">
+ <div class="card-header">
+ <img src="game-pubg-logo.png" alt="PUBG Mobile Logo" class="game-logo">
+ <h3 class="game-title">PUBG Mobile</h3>
+ <span class="game-genre">Battle Royale</span>
+ </div>
+ <div class="card-body">
+ <p class="game-description">Beli UC PUBG Murah & Cepat. Jadilah yang terakhir bertahan!</p>
+ </div>
+ <div class="card-footer">
+ <a href="topup.html?game=pubg" class="btn btn-game btn-hover-effect">Top-Up UC</a>
+ </div>
+ </div>
+
+ <!-- Contoh Item Game 3 -->
+ <div class="game-card premium" data-genre="rpg" data-id="genshin">
+ <div class="card-header">
+ <img src="game-genshin-logo.png" alt="Genshin Impact Logo" class="game-logo">
+ <h3 class="game-title">Genshin Impact</h3>
+ <span class="game-genre">RPG</span>
+ </div>
+ <div class="card-body">
+ <p class="game-description">Isi Genesis Crystals untuk karakter impianmu di Teyvat.</p>
+ </div>
+ <div class="card-footer">
+ <a href="topup.html?game=genshin" class="btn btn-game btn-hover-effect">Top-Up Crystal</a>
+ </div>
+ </div>
+
+ <!-- Contoh Item Game 4 -->
+ <div class="game-card premium" data-genre="fps" data-id="valorant">
+ <div class="card-header">
+ <img src="game-valorant-logo.png" alt="Valorant Logo" class="game-logo">
+ <h3 class="game-title">Valorant</h3>
+ <span class="game-genre">FPS</span>
+ </div>
+ <div class="card-body">
+ <p class="game-description">Beli Valorant Points (VP) untuk skin agent kerenmu.</p>
+ </div>
+ <div class="card-footer">
+ <a href="topup.html?game=valorant" class="btn btn-game btn-hover-effect">Top-Up VP</a>
+ </div>
+ </div>
+ <!-- Tambahkan lebih banyak game premium di sini -->
+ </div>
+ <div class="view-all-games">
+ <a href="daftar-game-lengkap.html" class="btn btn-outline-dark btn-hover-effect">Jelajahi Semua Game</a>
+ </div>
+ </div>
+ </section>
+
+ <!-- Why Choose Us Section -->
+ <section class="why-choose-us">
+ <div class="container">
+ <h2 class="section-title">Kenapa Gamer Premium Memilih Kami?</h2>
+ <div class="reasons-grid">
+ <div class="reason-item">
+ <div class="reason-icon"><i class="fas fa-bolt"></i></div>
+ <h3>Proses Kilat Super Cepat</h3>
+ <p>Transaksi top-up Anda selesai dalam hitungan detik, bukan menit. Langsung main tanpa menunggu!</p>
+ </div>
+ <div class="reason-item">
+ <div class="reason-icon"><i class="fas fa-wallet"></i></div>
+ <h3>Metode Pembayaran Tanpa Batas</h3>
+ <p>Dari E-wallet populer, transfer bank, hingga pulsa, kami punya semua yang Anda butuhkan.</p>
+ </div>
+ <div class="reason-item">
+ <div class="reason-icon"><i class="fas fa-gift"></i></div>
+ <h3>Promo & Bonus Eksklusif</h3>
+ <p>Dapatkan penawaran terbaik, diskon spesial, dan item bonus hanya di sini.</p>
+ </div>
+ <div class="reason-item">
+ <div class="reason-icon"><i class="fas fa-headset"></i></div>
+ <h3>Dukungan Pelanggan Prioritas</h3>
+ <p>Tim support kami siap membantu Anda 24/7 dengan responsif dan solusi terbaik.</p>
+ </div>
+ <div class="reason-item">
+ <div class="reason-icon"><i class="fas fa-lock"></i></div>
+ <h3>Keamanan Level Militer</h3>
+ <p>Transaksi terenkripsi dan data Anda terlindungi sepenuhnya. Bermainlah dengan tenang.</p>
+ </div>
+ <div class="reason-item">
+ <div class="reason-icon"><i class="fas fa-chart-line"></i></div>
+ <h3>Harga Paling Kompetitif</h3>
+ <p>Kami selalu memberikan harga terbaik di pasar agar Anda mendapatkan nilai maksimal.</p>
+ </div>
+ </div>
+ </div>
+ </section>
+
+ <!-- How It Works Section -->
+ <section class="how-it-works">
+ <div class="container">
+ <h2 class="section-title">Begini Cara Kerjanya</h2>
+ <div class="steps-container">
+ <div class="step-visual">
+ <!-- Ilustrasi/Animasi bisa ditambahkan di sini -->
+ <img src="how-it-works-graphic.svg" alt="Ilustrasi Cara Kerja">
+ </div>
+ <div class="steps-list">
+ <div class="step">
+ <span class="step-number">1</span>
+ <h3>Pilih Game & Nominal</h3>
+ <p>Cari game Anda, pilih jumlah mata uang game yang diinginkan.</p>
+ </div>
+ <div class="step">
+ <span class="step-number">2</span>
+ <h3>Masukkan Detail Akun</h3>
+ <p>Isi User ID, Server (jika perlu), dan Nickname Anda dengan benar.</p>
+ </div>
+ <div class="step">
+ <span class="step-number">3</span>
+ <h3>Bayar dengan Mudah</h3>
+ <p>Pilih metode pembayaran favorit Anda dan selesaikan transaksi.</p>
+ </div>
+ <div class="step">
+ <span class="step-number">4</span>
+ <h3>Item Langsung Masuk!</h3>
+ <p>Nikmati item game Anda secara instan setelah pembayaran terkonfirmasi.</p>
+ </div>
+ </div>
+ </div>
+ </div>
+ </section>
+
+ <!-- Featured Promotions Section -->
+ <section class="featured-promotions">
+ <div class="container">
+ <h2 class="section-title">Promosi Spesial Minggu Ini</h2>
+ <div class="promo-grid">
+ <!-- Contoh Promo 1 -->
+ <div class="promo-card">
+ <img src="promo-bg-1.jpg" alt="Promo BG 1">
+ <div class="promo-content">
+ <h3>Diskon 15% All Top-Up MLBB</h3>
+ <p>Periode: 1-7 Agustus 2023. Gunakan kode: MLBBDEAL.</p>
+ <a href="promo.html#promo-mlbb" class="btn btn-promo btn-hover-effect">Lihat Detail</a>
+ </div>
+ </div>
+ <!-- Contoh Promo 2 -->
+ <div class="promo-card">
+ <img src="promo-bg-2.jpg" alt="Promo BG 2">
+ <div class="promo-content">
+ <h3>Bonus UC 20% untuk PUBG Mobile</h3>
+ <p>Top-up UC min. 500 dapatkan bonus 20%. Berlaku selamanya!</p>
+ <a href="promo.html#promo-pubg" class="btn btn-promo btn-hover-effect">Lihat Detail</a>
+ </div>
+ </div>
+ <!-- Tambahkan lebih banyak promo -->
+ </div>
+ </div>
+ </section>
+
+ <!-- Footer Section -->
+ <footer>
+ <div class="container">
+ <div class="footer-content">
+ <div class="footer-col footer-about">
+ <img src="logo-premium-footer.png" alt="Logo Footer" class="footer-logo-img">
+ <p>Platform top-up game terdepan yang menghadirkan pengalaman premium bagi setiap gamer. Kecepatan, keamanan, dan kepuasan Anda adalah prioritas kami.</p>
+ <div class="social-links">
+ <a href="#" aria-label="Facebook"><i class="fab fa-facebook-f"></i></a>
+ <a href="#" aria-label="Twitter"><i class="fab fa-twitter"></i></a>
+ <a href="#" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+ <a href="#" aria-label="Discord"><i class="fab fa-discord"></i></a>
+ <a href="#" aria-label="YouTube"><i class="fab fa-youtube"></i></a>
+ </div>
+ </div>
+ <div class="footer-col footer-nav">
+ <h4>Navigasi Cepat</h4>
+ <ul>
+ <li><a href="index.html">Beranda</a></li>
+ <li><a href="daftar-game.html">Game Store</a></li>
+ <li><a href="cara-topup.html">Panduan</a></li>
+ <li><a href="promo.html">Promosi</a></li>
+ <li><a href="support.html">Dukungan</a></li>
+ <li><a href="akun.html">Akun Saya</a></li>
+ </ul>
+ </div>
+ <div class="footer-col footer-legal">
+ <h4>Penting</h4>
+ <ul>
+ <li><a href="kebijakan-privasi.html">Kebijakan Privasi</a></li>
+ <li><a href="syarat-ketentuan.html">Syarat & Ketentuan</a></li>
+ <li><a href="faq.html">Pertanyaan Umum (FAQ)</a></li>
+ <li><a href="blog.html">Blog Gamer</a></li>
+ </ul>
+ </div>
+ <div class="footer-col footer-contact">
+ <h4>Butuh Bantuan?</h4>
+ <p><i class="fas fa-envelope"></i> <a href="mailto:support@namewebsite.com">support@namewebsite.com</a></p>
+ <p><i class="fas fa-phone"></i> +62 812-XXXX-XXXX</p>
+ <p><i class="fas fa-map-marker-alt"></i> Jakarta, Indonesia</p>
+ </div>
+ </div>
+ <div class="footer-bottom">
+ <p>&copy; 2023 <a href="index.html">Nama Website Top-Up Game Anda</a>. Hak Cipta Dilindungi.</p>
+ </div>
+ </div>
+ </footer>
+
+ <!-- Tombol Kembali ke Atas -->
+ <button id="backToTopBtn" title="Kembali ke Atas"><i class="fas fa-chevron-up"></i></button>
+
+ <!-- Link ke JavaScript -->
+ <script src="script.js"></script>
+</body>
+</html>
